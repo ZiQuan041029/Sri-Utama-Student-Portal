@@ -1,0 +1,30 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+
+footer {
+    text-align: left;
+    font-size: 20px;
+    line-height: 1.5;
+    background-color: #333;
+    color: rgb(255, 255, 255);
+    }
+
+h1{
+    font-size: larger;
+}
+
+.contact-info{
+    padding-right: 100px;
+}
+
+.contact-info img{
+    padding-right: 10px;
+}
+
+.footer-container{
+    padding-left: 10px;
+    padding-top: 10px;
+    padding-bottom:10px;
+}

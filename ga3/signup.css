@@ -1,0 +1,57 @@
+body {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+}
+
+.role {
+    margin-bottom: 5px;
+}
+
+.role input {
+    margin-top: 20px;
+    margin-bottom: 20px;
+    width: 150px;
+    align-self: center;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 10px;
+}
+
+.form-group label {
+    margin-bottom: 5px;
+    text-align: left;
+}
+
+.form-group input {
+    padding: 5px;
+    width: 200px;
+    box-sizing: border-box;
+    align-self: center;
+}
+
+.box-container{
+    text-align: center;
+    width: 50%;
+    margin:auto;
+    border: 1px solid black;
+    padding: 20px;
+}
+
+.label {
+    padding: 5px;
+    width: 200px;
+    box-sizing: border-box;
+    align-self: center;
+}
+
+.label2 {
+    padding: 5px;
+    width: 210px;
+    box-sizing: border-box;
+    align-self: center;
+}

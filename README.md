@@ -8,12 +8,6 @@ Academic institutions require a streamlined way to separate student-facing infor
 ## 💡 The Solution
 The Sri Utama Student Portal is a custom-built web application that provides a centralized, secure environment for both students and faculty. By utilizing a robust PHP backend and a relational SQL database, the system automatically routes users to their specific dashboards based on their authentication role.
 
-### 📸 Application Preview
-> *(Note to recruiter: Insert a screenshot of your website's home page or dashboard here!)*
-> ![Dashboard Preview](screenshot1.png)
-
----
-
 ## ✨ Key Features
 
 *   **Role-Based Access Control (RBAC):** Distinct login routing for Students vs. Staff (e.g., `alicia123`), ensuring data privacy.
@@ -22,7 +16,6 @@ The Sri Utama Student Portal is a custom-built web application that provides a c
 *   **Automated Audit Logging:** When an administrator deletes a student profile from the active database, the backend automatically triggers an `INSERT INTO` SQL command to archive the removal in a separate `Record` history table.
 *   **Responsive UI/UX:** Clean frontend design featuring interactive elements like a custom-built image carousel.
 
----
 
 ## 🛠️ Tech Stack
 
